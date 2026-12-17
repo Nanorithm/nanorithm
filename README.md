@@ -14,10 +14,10 @@ I build native macOS tools in **Rust + SwiftUI**, **MCP servers** that give AI a
 |---|---|---|
 | **PKHeX-MacOS** | Native macOS port of PKHeX: core save-editing logic rewritten in Rust, SwiftUI front end with legal-move checks, ball picker and box wallpapers | Rust · SwiftUI · C# |
 | **Unity-Win2Mac** | Converts Windows Unity (Mono) builds into native macOS apps. Handles URP games, LZ4-packed data and exe icons, with a SwiftUI app on top | Python · C# · SwiftUI |
-| [**Marvel Rivals MCP servers**](https://github.com/Nanorithm) | MCP servers that let AI agents pull player profiles, match history, hero data and pro-play stats for match analysis | TypeScript · MCP |
-| [**CurseForge MCP Server**](https://github.com/Nanorithm) | MCP server for the CurseForge platform: search mods, upload files, manage comments and descriptions for any game | TypeScript · MCP |
+| **Marvel Rivals MCP servers** | MCP servers that let AI agents pull player profiles, match history, hero data and pro-play stats for match analysis | TypeScript · MCP |
+| **CurseForge MCP Server** | MCP server for the CurseForge platform: search mods, upload files, manage comments and descriptions for any game | TypeScript · MCP |
 | **chasrivers-2026** | Personal portfolio with a power-on boot sequence, arc reactor and explorable galaxy room | React Three Fiber · GSAP · Tailwind |
-| [**Open-LLM-VTuber**](https://github.com/Nanorithm/Open-LLM-VTuber-Web) | Contributions to an LLM-driven VTuber: Fish Audio TTS voice provider, saved voices, Live2D models, Apple Silicon build | Electron · React · Python |
+| **Open-LLM-VTuber** | Contributions to an LLM-driven VTuber: Fish Audio TTS voice provider, saved voices, Live2D models, Apple Silicon build | Electron · React · Python |
 
 <details>
 <summary>More projects</summary>
